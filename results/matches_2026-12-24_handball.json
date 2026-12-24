@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-24",
+  "sport": "handball",
+  "generatedAt": "2026-12-24T04:19:53.025791",
+  "stats": {
+    "total": 2,
+    "qualifying": 0,
+    "formAdvantage": 0
+  },
+  "matches": [
+    {
+      "id": -5358170569706235710,
+      "homeTeam": "RK Bor K",
+      "awayTeam": "Cair K",
+      "time": "24.12.2026 17:00",
+      "date": "2026-12-24",
+      "league": null,
+      "country": "",
+      "sport": "handball",
+      "matchUrl": "https://www.livesport.com/pl/mecz/pilka-reczna/cair-pUOpeq5j/rk-bor-IR6Cy21i/?mid=rkWR63hl",
+      "qualifies": false,
+      "h2h": {
+        "home": 0,
+        "draw": 0,
+        "away": 0,
+        "total": 0,
+        "winRate": 0
+      },
+      "homeForm": [],
+      "awayForm": [],
+      "homeFormHome": [],
+      "awayFormAway": [],
+      "formAdvantage": false,
+      "odds": null,
+      "forebet": null,
+      "sofascore": null,
+      "focusTeam": "home",
+      "scoring": null,
+      "tennis": null,
+      "confidence": 0,
+      "value_bet": false
+    },
+    {
+      "id": -3512958535701382241,
+      "homeTeam": "Chernomorochka K",
+      "awayTeam": "Togliatti K",
+      "time": "24.12.2026 16:00",
+      "date": "2026-12-24",
+      "league": null,
+      "country": "",
+      "sport": "handball",
+      "matchUrl": "https://www.livesport.com/pl/mecz/pilka-reczna/chernomorochka-42G0Lqwc/togliatti-ADM6TP30/?mid=jNHSp1Qj",
+      "qualifies": false,
+      "h2h": {
+        "home": 0,
+        "draw": 0,
+        "away": 0,
+        "total": 0,
+        "winRate": 0
+      },
+      "homeForm": [],
+      "awayForm": [],
+      "homeFormHome": [],
+      "awayFormAway": [],
+      "formAdvantage": false,
+      "odds": null,
+      "forebet": null,
+      "sofascore": null,
+      "focusTeam": "home",
+      "scoring": null,
+      "tennis": null,
+      "confidence": 0,
+      "value_bet": false
+    }
+  ]
+}
