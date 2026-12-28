@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-28",
+  "sport": "tennis",
+  "generatedAt": "2026-12-28T04:04:07.293115",
+  "stats": {
+    "total": 2,
+    "qualifying": 0,
+    "formAdvantage": 0
+  },
+  "matches": [
+    {
+      "id": -418087449005107471,
+      "homeTeam": "Jianu F. C.",
+      "awayTeam": "Mashtakov N.",
+      "time": "28.12.2026 08:00",
+      "date": "2026-12-28",
+      "league": "",
+      "country": "",
+      "sport": "tennis",
+      "matchUrl": "https://www.livesport.com/pl/mecz/tenis/jianu-filip-cristian-CpC7C67k/mashtakov-nikita-SC4vdKb1/?mid=SjR5K2cU",
+      "qualifies": false,
+      "h2h": {
+        "home": 0,
+        "draw": 0,
+        "away": 0,
+        "total": 0,
+        "winRate": 0
+      },
+      "homeForm": [],
+      "awayForm": [],
+      "homeFormHome": [],
+      "awayFormAway": [],
+      "formAdvantage": false,
+      "odds": null,
+      "forebet": null,
+      "sofascore": null,
+      "focusTeam": "home",
+      "scoring": {
+        "pick": "A",
+        "prob": 58.2,
+        "ev": 0.0,
+        "edge": 0.0,
+        "kelly": 0.0,
+        "confidence": 29.0,
+        "dataQuality": 0.2
+      },
+      "tennis": {
+        "surface": "clay",
+        "rankingA": 297,
+        "rankingB": 420,
+        "probA": 58.2,
+        "probB": 41.8
+      },
+      "confidence": 29.0,
+      "value_bet": false
+    },
+    {
+      "id": -284559860114607106,
+      "homeTeam": "Prisacariu A.",
+      "awayTeam": "Balan S. V.",
+      "time": "28.12.2026 08:00",
+      "date": "2026-12-28",
+      "league": "",
+      "country": "",
+      "sport": "tennis",
+      "matchUrl": "https://www.livesport.com/pl/mecz/tenis/balan-sara-victoria-dbf60MlR/prisacariu-andreea-APJPAjJh/?mid=2cLEv6rn",
+      "qualifies": false,
+      "h2h": {
+        "home": 0,
+        "draw": 0,
+        "away": 0,
+        "total": 0,
+        "winRate": 0
+      },
+      "homeForm": [],
+      "awayForm": [],
+      "homeFormHome": [],
+      "awayFormAway": [],
+      "formAdvantage": false,
+      "odds": null,
+      "forebet": null,
+      "sofascore": null,
+      "focusTeam": "home",
+      "scoring": {
+        "pick": "A",
+        "prob": 58.7,
+        "ev": 0.0,
+        "edge": 0.0,
+        "kelly": 0.0,
+        "confidence": 30.0,
+        "dataQuality": 0.2
+      },
+      "tennis": {
+        "surface": "clay",
+        "rankingA": 509,
+        "rankingB": 717,
+        "probA": 58.7,
+        "probB": 41.3
+      },
+      "confidence": 30.0,
+      "value_bet": false
+    }
+  ]
+}
